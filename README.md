@@ -5,7 +5,7 @@
 
 Each peer keeps a copy of the same ledger. A miner searches for a valid hash, asks the other peers to verify it and earns one coin if its block stays on the chain. The supplied `labrpc` network runs the peers inside one Go test process.
 
-[Team roster](Teammembers.txt) · [Peer implementation](blockchain-student/src/blockchain/blockchain.go) · [Block and hash rules](blockchain-student/src/blockchain/block.go)
+[Team roster](Team-members.txt) · [Peer implementation](blockchain-student/src/blockchain/blockchain.go) · [Block and hash rules](blockchain-student/src/blockchain/block.go)
 
 ## Run the assignment
 
