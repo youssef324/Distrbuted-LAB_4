@@ -5,7 +5,7 @@
 
 Each peer keeps a copy of the same ledger. A miner searches for a valid hash, asks the other peers to verify it and earns one coin if its block stays on the chain. The supplied `labrpc` network runs the peers inside one Go test process.
 
-[Peer implementation](blockchain-student/src/blockchain/blockchain.go) · [Block and hash rules](blockchain-student/src/blockchain/block.go)
+[Peer implementation](blockchain-student/src/blockchain/blockchain.go)
 
 ## Run the assignment
 
@@ -88,13 +88,11 @@ The last hash starts with a hexadecimal 3. Its first **two bits** are both zero.
 
 | Path relative to the repository root | Purpose |
 | --- | --- |
-| `blockchain-student/src/blockchain/block.go` | Block fields, genesis, digest, difficulty and chain comparison |
-| `blockchain-student/src/blockchain/blockchain.go` | Mining, voting, commit, rewards, synchronization and commands |
+| `blockchain-student/src/blockchain/blockchain.go` | Block validation, mining, voting, commit, rewards, synchronization and commands |
 | `blockchain-student/src/blockchain/config.go` | Original network setup and tester commands, unchanged |
 | `blockchain-student/src/blockchain/test_test.go` | Original five grading tests, unchanged |
 | `blockchain-student/src/blockchain/ledger_test.go` | Nine extra checks including the worked example, veto and recovery |
 | `blockchain-student/src/labrpc/labrpc.go` | Original simulated transport, unchanged |
-| `Lab4-Report.pdf` | Design, worked example, test evidence and limitations |
 | `group.txt`, `Team members.txt` | Identical rosters with the three student IDs |
 
 ## Team
